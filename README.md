@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm [George Samuel]
 
-<!--
-**Teflon-upbringing/Teflon-upbringing** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- I'm currently learning computer programming at IYF kenya.
+- I'm interested in AI and software engineering 
+- I'm looking to collaborate on Machine Learning and web development projects.
 
-Here are some ideas to get you started:
+## Skills I'm Building
+- Git and GitHub
+- python basics 
+- javascript 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Projects
+- [pydroid 4](link)— an android application that supports and runs python code with ease. 
+
+## How to Reach Me
+- Email: sammynjenga1224@gmail.com 
+- LinkedIn: Teflon-upbringing 
